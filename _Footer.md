@@ -1,1 +1,1 @@
-Don`t forget to rank this game and other on [LudumDare40](https://ldjam.com/)
+Don`t forget to rank this game and other on [LudumDare 40](https://ldjam.com/)
